@@ -1,0 +1,27 @@
+# Security & Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Node & Dependencies
+node_modules/
+dist/
+build/
+.npm/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Evaluation Traces & Outputs (Local artifacts)
+evals/artifacts/traces/
+evals/artifacts/scorecards/
+.DS_Store
+*.log
+sample cvs/
