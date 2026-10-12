@@ -6,11 +6,21 @@
 [![React](https://img.shields.io/badge/React-18-61DAFB?logo=react)](https://react.dev/)
 [![Vite](https://img.shields.io/badge/Vite-5.4-646CFF?logo=vite)](https://vitejs.dev/)
 [![Vitest](https://img.shields.io/badge/Vitest-283%20Passed-green?logo=vitest)](https://vitest.dev/)
+[![YouTube Demo](https://img.shields.io/badge/YouTube-Video%20Demo-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=UqzupKwdW4o)
 [![Security: Zero Server Retention](https://img.shields.io/badge/Security-Zero%20Server%20Retention-success)](#ephemeral-client-privacy-byok)
 
 ---
 
+## 📺 Video Demo Walkthrough
+
+[![LinkedIn Profile Optimizer Demo Walkthrough](https://img.youtube.com/vi/UqzupKwdW4o/maxresdefault.jpg)](https://www.youtube.com/watch?v=UqzupKwdW4o)
+
+> 🎥 **[Watch the full product walkthrough on YouTube (3 mins)](https://www.youtube.com/watch?v=UqzupKwdW4o)** to see the 4-stage pipeline, real-time linters, and Google XYZ scoring in action.
+
+---
+
 ## 🎯 Executive Overview & Functional MVP Framing
+
 
 This project was engineered to solve the primary failure modes of generic LLM resume writing: **ungrounded hallucinations**, **synthetic AI cliches** ("testament to", "spearheaded", "tapestry"), and **candidate PII exposure to third-party databases**.
 
