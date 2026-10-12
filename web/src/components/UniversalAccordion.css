@@ -1,0 +1,78 @@
+/* ==========================================================================
+   Universal Accordion Styles (Single-Expanded Invariant & Emil Kowalski)
+   ========================================================================== */
+
+.accordion-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  width: 100%;
+}
+
+.accordion-item {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  overflow: hidden;
+  transition: border-color var(--timing-fast) var(--ease-snappy),
+              box-shadow var(--timing-fast) var(--ease-snappy);
+}
+
+.accordion-item.is-expanded {
+  border-color: var(--accent-primary);
+  box-shadow: 0 4px 16px hsla(217, 91%, 60%, 0.12);
+}
+
+.accordion-item.is-approved {
+  border-color: hsla(152, 69%, 45%, 0.4);
+}
+
+.accordion-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.875rem 1.125rem;
+  cursor: pointer;
+  user-select: none;
+  background-color: transparent;
+  width: 100%;
+  border: none;
+  text-align: left;
+  transition: background-color var(--timing-fast) ease;
+}
+
+.accordion-header:hover {
+  background-color: var(--bg-tertiary);
+}
+
+.accordion-header:active {
+  transform: scale(0.995);
+}
+
+.accordion-chevron {
+  width: 18px;
+  height: 18px;
+  color: var(--text-muted);
+  transition: transform var(--timing-snappy) var(--ease-snappy);
+}
+
+.accordion-item.is-expanded .accordion-chevron {
+  transform: rotate(180deg);
+  color: var(--accent-primary);
+}
+
+.accordion-body {
+  padding: 0 1.125rem 1.125rem;
+  animation: accordionEntrance var(--timing-snappy) var(--ease-snappy) forwards;
+}
+
+@keyframes accordionEntrance {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

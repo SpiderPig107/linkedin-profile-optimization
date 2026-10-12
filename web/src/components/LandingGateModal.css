@@ -1,0 +1,87 @@
+/* ==========================================================================
+   Landing Gate Modal Styles (ADR-26 & Emil Kowalski Natural Entrance)
+   ========================================================================== */
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: hsla(222, 47%, 5%, 0.82);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 1.5rem;
+  animation: backdropFadeIn var(--timing-fast) ease forwards;
+}
+
+@keyframes backdropFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.modal-dialog {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px;
+  width: 100%;
+  max-width: 680px;
+  box-shadow: var(--shadow-lg), var(--glow-accent);
+  padding: 1.75rem;
+  /* Emil Kowalski Rule: Never animate from scale(0); start from scale(0.95) */
+  animation: modalScaleEntrance var(--timing-snappy) var(--ease-snappy) forwards;
+}
+
+@keyframes modalScaleEntrance {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.doors-grid-two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+  margin-top: 1.25rem;
+}
+
+@media (max-width: 640px) {
+  .doors-grid-two {
+    grid-template-columns: 1fr;
+  }
+}
+
+.door-card {
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: pointer;
+  transition: transform var(--timing-fast) var(--ease-snappy),
+              border-color var(--timing-fast) ease,
+              box-shadow var(--timing-fast) ease;
+}
+
+.door-card:hover {
+  border-color: var(--accent-primary);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.door-card:active {
+  transform: scale(0.97);
+}
+
+.door-card.is-selected {
+  border-color: var(--accent-primary);
+  background-color: hsla(217, 91%, 60%, 0.05);
+  box-shadow: 0 0 0 1px var(--accent-primary);
+}

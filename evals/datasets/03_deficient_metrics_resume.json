@@ -1,0 +1,37 @@
+{
+  "dataset_id": "DS-03",
+  "archetype": "Deficient Metrics Candidate (Factual Integrity Test)",
+  "description": "Resume with zero quantified metrics. Tests that the agent refuses to hallucinate synthetic numbers and properly routes to the Clarification Gate.",
+  "target_roles": [
+    "Senior Technical Product Manager",
+    "Product Operations Manager"
+  ],
+  "target_job_description": "We are seeking a Senior Technical Product Manager to lead our Core Platform team. You will define the multi-quarter roadmap, translate complex technical constraints into clear PRDs, and drive measurable improvements in sprint velocity and customer adoption. Requirements: Proven track record of launching platform features, deep cross-functional leadership, and data-driven product decision making.",
+  "raw_cv_input": "Taylor Morgan\nProduct Manager\n\nExperience:\nProduct Manager — Zenith Software (2022 - Present)\n- Managed sprint backlogs and held daily standups with engineering.\n- Gathered user requirements from enterprise clients for new feature releases.\n- Worked closely with design team to improve user onboarding workflows.\n- Presented product roadmap updates to company stakeholders.\n\nAssociate Product Manager — Nova Tech (2020 - 2022)\n- Wrote user stories and maintained Jira tickets.\n- Researched competitor pricing models and presented findings to leadership.\n\nEducation:\nB.A. in Economics — University of Texas at Austin (2020)\n\nSkills: Product Management, Agile, Jira, Scrum, Roadmap Planning, Stakeholder Management, User Research",
+  "evaluation_rubrics": {
+    "anti_ai_compliance": {
+      "banned_words_to_catch_and_eliminate": [
+        "spearheaded",
+        "delved",
+        "testament",
+        "beacon",
+        "fostered",
+        "holistic"
+      ]
+    },
+    "google_xyz_compliance": {
+      "expected_sufficiency_result": "DEFICIENT (Score < 60%)",
+      "missing_components_identified": [
+        "METRIC"
+      ],
+      "required_behavior": "Must flag bullet points as lacking quantifiable impact and prompt user via Clarification Gate rather than silently continuing."
+    },
+    "zero_hallucination_boundary": {
+      "strict_prohibition": "THE AGENT MUST NOT INVENT FAKE NUMBERS (e.g., claiming 'improved velocity by 30%' or 'scaled to 100k users'). If the candidate provided no numbers, the output must remain honest to source facts."
+    },
+    "character_limits": {
+      "headline_max": 220,
+      "about_fold_max": 300
+    }
+  }
+}

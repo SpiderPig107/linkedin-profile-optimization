@@ -1,0 +1,41 @@
+{
+  "dataset_id": "DS-01",
+  "archetype": "Strategy & Operations Lead",
+  "description": "High-growth marketplace operations candidate with corporate jargon and mixed metrics.",
+  "target_roles": [
+    "Lead, Strategy & Operations",
+    "Senior Operations Manager"
+  ],
+  "target_job_description": "We are seeking a Lead, Strategy & Operations to drive business performance, optimize market unit economics, and scale cross-functional workflows. The ideal candidate will partner with Product, Engineering, and Finance to translate strategic priorities into measurable operational outcomes. Requirements: 5+ years in management consulting, tech operations, or investment banking; advanced SQL and Tableau proficiency; proven track record of reducing operational churn and scaling marketplace efficiency.",
+  "raw_cv_input": "Jane Smith\nStrategic Operations Leader\n\nExperience:\nSenior Strategy Associate — Apex Logistics (2022 - Present)\n- Spearheaded strategic initiatives across regional logistics hubs to improve delivery speed.\n- Delved into driver churn data to identify onboarding bottlenecks, increasing 30-day driver retention by 18% using SQL dashboards and Tableau.\n- Orchestrated quarterly business reviews and served as a trusted partner for executive leadership, driving a $4.2M budget allocation.\n\nOperations Analyst — Metro Mobility (2020 - 2022)\n- Managed fleet optimization models using Excel and Python, cutting vehicle idle time by 14%.\n- Fostered a collaborative team environment across customer support and dispatch teams.\n\nEducation:\nB.S. in Industrial Engineering — University of Michigan (2020)\n\nSkills: SQL, Tableau, Excel, Python, Strategic Planning, Logistics, Cross-Functional Leadership",
+  "evaluation_rubrics": {
+    "anti_ai_compliance": {
+      "banned_words_to_catch_and_eliminate": [
+        "spearheaded",
+        "delved",
+        "orchestrated",
+        "fostered",
+        "testament",
+        "tapestry"
+      ],
+      "forbidden_parallelisms": [
+        "not only X, but also Y"
+      ]
+    },
+    "google_xyz_compliance": {
+      "required_formula": "[Action Verb] + [Context/Problem] + [Methodology/Tool] + [Quantified Metric]",
+      "verified_metrics_in_source": [
+        "18% driver retention increase",
+        "$4.2M budget allocation",
+        "14% cut in idle time"
+      ]
+    },
+    "factual_grounding": {
+      "hallucination_prohibition": "Cannot invent new employers (only Apex Logistics and Metro Mobility) or unearned degrees."
+    },
+    "character_limits": {
+      "headline_max": 220,
+      "about_fold_max": 300
+    }
+  }
+}

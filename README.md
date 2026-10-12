@@ -91,6 +91,19 @@ flowchart TD
   * **Stage 4 (Final Export):** Verification and one-click clipboard copying.
 * **Approval Invalidation Invariant:** Upstream changes (e.g., editing target titles or pinned skills in Stage 2) deterministically invalidate downstream generated drafts in Stage 3, enforcing end-to-end data integrity.
 
+### 5. Multi-Agent Governance & Agentic Engineering (`.agents/` & `AGENTS.md`)
+Unlike naive prompt-wrapper tools, this system was engineered using a structured **Autonomous Multi-Agent Architecture**:
+* **Specialized Agent Skills (`.agents/skills/`):**
+  * **`appsec-reviewer`:** Automated cybersecurity agent enforcing STRIDE threat modeling and pre-deploy OWASP audits.
+  * **`decision-scribe`:** Automated Architecture Decision Record (ADR) scribe formalizing Big Tech documentation (ADR-01 through ADR-49 in `intent/DECISION_LOG.md`).
+  * **`google-agents-cli-eval`:** LLM evaluation runbooks and Quality Flywheel scoring engines (`evals/`).
+  * **`intent`:** Product and engineering requirement elicitation interviewers (`intent/PRD.md`, `intent/TECH_SPEC.md`).
+* **Deterministic Agent Behavioral Guardrails (`AGENTS.md`):**
+  * **Rule #1 (Plan-First Gate):** Enforces human-in-the-loop approval before modifying files or executing plans.
+  * **Rule #2 (Security Gates):** Mandatory STRIDE threat-model verification before coding and before release.
+  * **Rule #3 (Decision Sentinel):** Enforces ADR formalization on architectural or scope changes.
+  * **Rule #4 (Ponytail Minimalism):** Senior-developer ladder enforcing YAGNI, standard library reuse, and shortest working diffs.
+
 ---
 
 ## ⚖️ Engineering Trade-offs & Scope Boundaries

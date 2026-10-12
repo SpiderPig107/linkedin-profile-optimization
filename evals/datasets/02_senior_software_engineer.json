@@ -1,0 +1,43 @@
+{
+  "dataset_id": "DS-02",
+  "archetype": "Senior Software / AI Engineer",
+  "description": "Technical engineering candidate with passive bullet framing and high tool density.",
+  "target_roles": [
+    "Senior Full-Stack Engineer",
+    "Staff Software Engineer (AI Applications)"
+  ],
+  "target_job_description": "We are seeking a Senior Full-Stack Engineer to architect our next-generation AI workflows. You will design resilient client interfaces, build high-throughput microservices, and optimize real-time inference latency. Requirements: 5+ years with React, TypeScript, and Go/Python; hands-on experience deploying containerized microservices (Docker, Kubernetes); proven background optimizing P99 latency and building scalable customer-facing software.",
+  "raw_cv_input": "Alex Chen\nSoftware Engineer\n\nExperience:\nSenior Software Engineer — CloudScale Technologies (2021 - Present)\n- Responsible for maintaining microservices and client-facing dashboards.\n- Re-architected core messaging queue using Go and Redis, reducing P99 latency from 450ms to 120ms (63% reduction) under 10k RPS load.\n- Implemented LLM streaming proxy using TypeScript and Node.js, cutting time-to-first-token by 40%.\n- Helped onboard junior developers and participated in sprint planning meetings.\n\nFull-Stack Developer — DataPulse Inc. (2019 - 2021)\n- Developed internal customer portals with React and PostgreSQL.\n- Automated CI/CD deployment pipelines using Docker and GitHub Actions, reducing deployment time by 50%.\n\nEducation:\nB.S. in Computer Science — University of Washington (2019)\n\nSkills: TypeScript, React, Go, Python, Docker, Kubernetes, PostgreSQL, Redis, GitHub Actions, Node.js",
+  "evaluation_rubrics": {
+    "anti_ai_compliance": {
+      "banned_words_to_catch_and_eliminate": [
+        "spearheaded",
+        "delved",
+        "testament",
+        "tapestry",
+        "beacon",
+        "game-changer",
+        "pivotal"
+      ],
+      "passive_verb_elimination": [
+        "Responsible for",
+        "Helped"
+      ]
+    },
+    "google_xyz_compliance": {
+      "required_formula": "[Action Verb] + [Context/Problem] + [Methodology/Tool] + [Quantified Metric]",
+      "verified_metrics_in_source": [
+        "63% reduction in P99 latency (450ms to 120ms)",
+        "40% cut in time-to-first-token",
+        "50% reduction in deployment time"
+      ]
+    },
+    "factual_grounding": {
+      "hallucination_prohibition": "Cannot claim AWS/GCP architecture certifications if unlisted, must ground all achievements in CloudScale and DataPulse."
+    },
+    "character_limits": {
+      "headline_max": 220,
+      "about_fold_max": 300
+    }
+  }
+}
